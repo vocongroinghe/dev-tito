@@ -1,7 +1,7 @@
 {
-	"hotupdateUrl": "http://66.42.51.182/",
-	"bundleUrl": "http://66.42.51.182",
-	"developing": "66.42.51.182:8081",
+	"hotupdateUrl": "http://35.213.175.45/",
+	"bundleUrl": "http://35.213.175.45",
+	"developing": "35.213.175.45",
 	"api": "api",
 	"socket": "games",
 	"production": "apisocketpro.club",
